@@ -146,7 +146,7 @@ export async function askClaude(options: AskOptions): Promise<AskResult> {
   const client = new Anthropic({
     apiKey: options.apiKey,
     baseURL: ANTHROPIC_API_ORIGIN,
-    // The visitor brings their own key; see README "AI 模式的風險".
+    // The visitor brings their own key; see docs/ai-mode.md.
     dangerouslyAllowBrowser: true,
     maxRetries: 1,
     ...(options.fetch ? { fetch: options.fetch } : {}),

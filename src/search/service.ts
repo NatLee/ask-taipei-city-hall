@@ -6,7 +6,7 @@ import type { WordSegmenter } from './tokenize.ts';
  * When to answer directly, when to ask "did you mean…?", and when to admit
  * there is no match. The 2017 bot answered directly above a similarity of
  * 0.65 and offered up to three suggestions; these numbers play the same role
- * for BM25 and were tuned on real questions (see README, 檢索怎麼運作).
+ * for BM25 and were tuned on real questions (see docs/how-it-works.md).
  */
 export const ANSWER_RULES = {
   /** The best hit's question must cover this much of the query… */
